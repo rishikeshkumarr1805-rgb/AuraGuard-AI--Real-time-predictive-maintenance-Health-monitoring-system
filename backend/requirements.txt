@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+motor
+pymongo
+scikit-learn
+tensorflow
+pandas
+numpy
+websockets
+python-multipart
+python-dotenv
+pydantic
