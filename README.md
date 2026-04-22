@@ -67,5 +67,5 @@ This project is for educational and research purposes.
 
 👨‍💻 Author
 
-Akash / Rishikesh
-BTech / MCA (Data Science)
+Rishikesh Kumar
+MCA (Data Science)
