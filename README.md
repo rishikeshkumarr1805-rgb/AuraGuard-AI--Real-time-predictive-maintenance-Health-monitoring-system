@@ -1,7 +1,7 @@
 🚀 AuraGuard AI
 Real-time Predictive Maintenance & Health Monitoring System
-📌 Overview
 
+📌 Overview
 AuraGuard AI is an intelligent system designed to predict equipment failures before they occur. It uses advanced Machine Learning models like LSTM and Random Forest to estimate Remaining Useful Life (RUL) and monitor system health in real time.
 
 The platform provides an interactive dashboard for visualization, fault simulation, and decision support, helping industries shift from reactive to predictive maintenance.
