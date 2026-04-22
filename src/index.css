@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Space+Mono&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cyber-dark text-white font-mono;
+  background-image: 
+    linear-gradient(to right, rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.glow-text {
+  text-shadow: 0 0 10px currentColor;
+}
+
+.glow-border {
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+}
+
+.glow-border-red {
+  box-shadow: 0 0 15px rgba(255, 0, 60, 0.2);
+  border: 1px solid rgba(255, 0, 60, 0.3);
+}
+
+.glow-border-yellow {
+  box-shadow: 0 0 15px rgba(255, 207, 0, 0.2);
+  border: 1px solid rgba(255, 207, 0, 0.3);
+}
